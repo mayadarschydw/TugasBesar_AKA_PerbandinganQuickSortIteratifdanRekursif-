@@ -1,0 +1,241 @@
+kolom,urutan_data,pivot,n,algoritma,waktu_ms,perbandingan,kedalaman_maks
+MonthlyCharges,Acak,Awal,100,Iteratif,0.0535,649,13
+MonthlyCharges,Acak,Awal,100,Rekursif,0.0511,649,13
+MonthlyCharges,Acak,Tengah,100,Iteratif,0.0853,719,15
+MonthlyCharges,Acak,Tengah,100,Rekursif,0.0808,719,15
+MonthlyCharges,Acak,Acak,100,Iteratif,0.0871,654,14
+MonthlyCharges,Acak,Acak,100,Rekursif,0.0923,654,14
+MonthlyCharges,Acak,Median-of-three,100,Iteratif,0.0557,547,11
+MonthlyCharges,Acak,Median-of-three,100,Rekursif,0.0535,547,11
+MonthlyCharges,Acak,Awal,500,Iteratif,0.5267,5037,21
+MonthlyCharges,Acak,Awal,500,Rekursif,0.5174,5037,21
+MonthlyCharges,Acak,Tengah,500,Iteratif,0.4198,4965,21
+MonthlyCharges,Acak,Tengah,500,Rekursif,0.4021,4965,21
+MonthlyCharges,Acak,Acak,500,Iteratif,0.5112,4903,21
+MonthlyCharges,Acak,Acak,500,Rekursif,0.4933,4903,21
+MonthlyCharges,Acak,Median-of-three,500,Iteratif,0.3917,4105,16
+MonthlyCharges,Acak,Median-of-three,500,Rekursif,0.3755,4105,16
+MonthlyCharges,Acak,Awal,1000,Iteratif,0.9109,10915,23
+MonthlyCharges,Acak,Awal,1000,Rekursif,0.884,10915,23
+MonthlyCharges,Acak,Tengah,1000,Iteratif,0.926,10914,24
+MonthlyCharges,Acak,Tengah,1000,Rekursif,0.8918,10914,24
+MonthlyCharges,Acak,Acak,1000,Iteratif,1.1233,10815,23
+MonthlyCharges,Acak,Acak,1000,Rekursif,1.0951,10815,23
+MonthlyCharges,Acak,Median-of-three,1000,Iteratif,0.9228,9687,21
+MonthlyCharges,Acak,Median-of-three,1000,Rekursif,0.899,9687,21
+MonthlyCharges,Acak,Awal,2500,Iteratif,2.6319,32991,36
+MonthlyCharges,Acak,Awal,2500,Rekursif,2.5744,32991,36
+MonthlyCharges,Acak,Tengah,2500,Iteratif,2.8836,32782,36
+MonthlyCharges,Acak,Tengah,2500,Rekursif,2.8687,32782,36
+MonthlyCharges,Acak,Acak,2500,Iteratif,3.2506,32739,38
+MonthlyCharges,Acak,Acak,2500,Rekursif,3.2287,32739,38
+MonthlyCharges,Acak,Median-of-three,2500,Iteratif,2.6309,28766,34
+MonthlyCharges,Acak,Median-of-three,2500,Rekursif,2.5081,28766,34
+MonthlyCharges,Acak,Awal,5000,Iteratif,6.1571,79394,54
+MonthlyCharges,Acak,Awal,5000,Rekursif,6.0187,79394,54
+MonthlyCharges,Acak,Tengah,5000,Iteratif,6.098,77204,54
+MonthlyCharges,Acak,Tengah,5000,Rekursif,5.9307,77204,54
+MonthlyCharges,Acak,Acak,5000,Iteratif,7.4082,80161,59
+MonthlyCharges,Acak,Acak,5000,Rekursif,7.2861,80161,59
+MonthlyCharges,Acak,Median-of-three,5000,Iteratif,6.25,70868,54
+MonthlyCharges,Acak,Median-of-three,5000,Rekursif,6.1151,70868,54
+MonthlyCharges,Hampir terurut,Awal,100,Iteratif,0.1294,3310,98
+MonthlyCharges,Hampir terurut,Awal,100,Rekursif,0.1284,3310,98
+MonthlyCharges,Hampir terurut,Tengah,100,Iteratif,0.0454,485,8
+MonthlyCharges,Hampir terurut,Tengah,100,Rekursif,0.0431,485,8
+MonthlyCharges,Hampir terurut,Acak,100,Iteratif,0.0739,697,15
+MonthlyCharges,Hampir terurut,Acak,100,Rekursif,0.0708,697,15
+MonthlyCharges,Hampir terurut,Median-of-three,100,Iteratif,0.0545,712,27
+MonthlyCharges,Hampir terurut,Median-of-three,100,Rekursif,0.0521,712,27
+MonthlyCharges,Hampir terurut,Awal,500,Iteratif,2.8354,65914,327
+MonthlyCharges,Hampir terurut,Awal,500,Rekursif,2.7448,65914,327
+MonthlyCharges,Hampir terurut,Tengah,500,Iteratif,0.3124,3620,13
+MonthlyCharges,Hampir terurut,Tengah,500,Rekursif,0.3,3620,13
+MonthlyCharges,Hampir terurut,Acak,500,Iteratif,0.4775,4779,20
+MonthlyCharges,Hampir terurut,Acak,500,Rekursif,0.4592,4779,20
+MonthlyCharges,Hampir terurut,Median-of-three,500,Iteratif,0.431,7004,70
+MonthlyCharges,Hampir terurut,Median-of-three,500,Rekursif,0.4222,7004,70
+MonthlyCharges,Hampir terurut,Awal,1000,Iteratif,7.3406,176599,448
+MonthlyCharges,Hampir terurut,Awal,1000,Rekursif,7.1387,176599,448
+MonthlyCharges,Hampir terurut,Tengah,1000,Iteratif,0.7427,8663,17
+MonthlyCharges,Hampir terurut,Tengah,1000,Rekursif,0.7265,8663,17
+MonthlyCharges,Hampir terurut,Acak,1000,Iteratif,1.065,10810,22
+MonthlyCharges,Hampir terurut,Acak,1000,Rekursif,1.0316,10810,22
+MonthlyCharges,Hampir terurut,Median-of-three,1000,Iteratif,1.6591,33801,138
+MonthlyCharges,Hampir terurut,Median-of-three,1000,Rekursif,1.6491,33801,138
+MonthlyCharges,Hampir terurut,Awal,2500,Iteratif,25.8912,622965,561
+MonthlyCharges,Hampir terurut,Awal,2500,Rekursif,25.6848,622965,561
+MonthlyCharges,Hampir terurut,Tengah,2500,Iteratif,2.2229,27007,34
+MonthlyCharges,Hampir terurut,Tengah,2500,Rekursif,2.1465,27007,34
+MonthlyCharges,Hampir terurut,Acak,2500,Iteratif,3.2273,35427,35
+MonthlyCharges,Hampir terurut,Acak,2500,Rekursif,3.1479,35427,35
+MonthlyCharges,Hampir terurut,Median-of-three,2500,Iteratif,6.2699,128431,255
+MonthlyCharges,Hampir terurut,Median-of-three,2500,Rekursif,6.2626,128431,255
+MonthlyCharges,Hampir terurut,Awal,5000,Iteratif,50.9125,1129794,741
+MonthlyCharges,Hampir terurut,Awal,5000,Rekursif,50.18,1129794,741
+MonthlyCharges,Hampir terurut,Tengah,5000,Iteratif,5.0099,64736,52
+MonthlyCharges,Hampir terurut,Tengah,5000,Rekursif,4.8864,64736,52
+MonthlyCharges,Hampir terurut,Acak,5000,Iteratif,6.8088,78407,53
+MonthlyCharges,Hampir terurut,Acak,5000,Rekursif,6.6722,78407,53
+MonthlyCharges,Hampir terurut,Median-of-three,5000,Iteratif,12.983,266585,385
+MonthlyCharges,Hampir terurut,Median-of-three,5000,Rekursif,13.0041,266585,385
+MonthlyCharges,Terurut,Awal,100,Iteratif,0.1897,4950,99
+MonthlyCharges,Terurut,Awal,100,Rekursif,0.1944,4950,99
+MonthlyCharges,Terurut,Tengah,100,Iteratif,0.0431,482,8
+MonthlyCharges,Terurut,Tengah,100,Rekursif,0.0408,482,8
+MonthlyCharges,Terurut,Acak,100,Iteratif,0.0743,723,15
+MonthlyCharges,Terurut,Acak,100,Rekursif,0.0715,723,15
+MonthlyCharges,Terurut,Median-of-three,100,Iteratif,0.0485,484,9
+MonthlyCharges,Terurut,Median-of-three,100,Rekursif,0.0461,484,9
+MonthlyCharges,Terurut,Awal,500,Iteratif,5.1704,124750,499
+MonthlyCharges,Terurut,Awal,500,Rekursif,4.918,124750,499
+MonthlyCharges,Terurut,Tengah,500,Iteratif,0.3004,3567,12
+MonthlyCharges,Terurut,Tengah,500,Rekursif,0.2889,3567,12
+MonthlyCharges,Terurut,Acak,500,Iteratif,0.4753,4856,19
+MonthlyCharges,Terurut,Acak,500,Rekursif,0.4593,4856,19
+MonthlyCharges,Terurut,Median-of-three,500,Iteratif,0.3522,4354,37
+MonthlyCharges,Terurut,Median-of-three,500,Rekursif,0.337,4354,37
+MonthlyCharges,Terurut,Awal,1000,Iteratif,21.0825,499500,999
+MonthlyCharges,Terurut,Awal,1000,Rekursif,20.288,499500,999
+MonthlyCharges,Terurut,Tengah,1000,Iteratif,0.7004,8289,17
+MonthlyCharges,Terurut,Tengah,1000,Rekursif,0.6751,8289,17
+MonthlyCharges,Terurut,Acak,1000,Iteratif,1.0604,10819,23
+MonthlyCharges,Terurut,Acak,1000,Rekursif,1.0347,10819,23
+MonthlyCharges,Terurut,Median-of-three,1000,Iteratif,0.9874,15799,147
+MonthlyCharges,Terurut,Median-of-three,1000,Rekursif,0.9563,15799,147
+MonthlyCharges,Terurut,Awal,2500,Iteratif,124.2141,3123750,2499
+MonthlyCharges,Terurut,Awal,2500,Rekursif,122.9767,3123750,2499
+MonthlyCharges,Terurut,Tengah,2500,Iteratif,2.0592,25399,33
+MonthlyCharges,Terurut,Tengah,2500,Rekursif,2.0182,25399,33
+MonthlyCharges,Terurut,Acak,2500,Iteratif,3.0366,33259,36
+MonthlyCharges,Terurut,Acak,2500,Rekursif,2.9625,33259,36
+MonthlyCharges,Terurut,Median-of-three,2500,Iteratif,8.7908,194263,425
+MonthlyCharges,Terurut,Median-of-three,2500,Rekursif,8.7063,194263,425
+MonthlyCharges,Terurut,Awal,5000,Iteratif,488.5638,12497500,4999
+MonthlyCharges,Terurut,Awal,5000,Rekursif,487.1206,12497500,4999
+MonthlyCharges,Terurut,Tengah,5000,Iteratif,4.7318,61524,52
+MonthlyCharges,Terurut,Tengah,5000,Rekursif,4.6069,61524,52
+MonthlyCharges,Terurut,Acak,5000,Iteratif,6.9023,79554,54
+MonthlyCharges,Terurut,Acak,5000,Rekursif,6.7257,79554,54
+MonthlyCharges,Terurut,Median-of-three,5000,Iteratif,36.0814,830690,970
+MonthlyCharges,Terurut,Median-of-three,5000,Rekursif,36.1132,830690,970
+TotalCharges,Acak,Awal,100,Iteratif,0.0539,644,14
+TotalCharges,Acak,Awal,100,Rekursif,0.051,644,14
+TotalCharges,Acak,Tengah,100,Iteratif,0.0596,700,15
+TotalCharges,Acak,Tengah,100,Rekursif,0.0566,700,15
+TotalCharges,Acak,Acak,100,Iteratif,0.0742,641,16
+TotalCharges,Acak,Acak,100,Rekursif,0.0715,641,16
+TotalCharges,Acak,Median-of-three,100,Iteratif,0.0558,560,11
+TotalCharges,Acak,Median-of-three,100,Rekursif,0.0534,560,11
+TotalCharges,Acak,Awal,500,Iteratif,0.3924,4787,21
+TotalCharges,Acak,Awal,500,Rekursif,0.3774,4787,21
+TotalCharges,Acak,Tengah,500,Iteratif,0.4063,4822,20
+TotalCharges,Acak,Tengah,500,Rekursif,0.3962,4822,20
+TotalCharges,Acak,Acak,500,Iteratif,0.4844,4632,18
+TotalCharges,Acak,Acak,500,Rekursif,0.466,4632,18
+TotalCharges,Acak,Median-of-three,500,Iteratif,0.3793,4029,15
+TotalCharges,Acak,Median-of-three,500,Rekursif,0.3683,4029,15
+TotalCharges,Acak,Awal,1000,Iteratif,0.8957,10930,23
+TotalCharges,Acak,Awal,1000,Rekursif,0.8708,10930,23
+TotalCharges,Acak,Tengah,1000,Iteratif,0.9437,11081,23
+TotalCharges,Acak,Tengah,1000,Rekursif,0.9127,11081,23
+TotalCharges,Acak,Acak,1000,Iteratif,1.1203,10885,23
+TotalCharges,Acak,Acak,1000,Rekursif,1.078,10885,23
+TotalCharges,Acak,Median-of-three,1000,Iteratif,0.8806,9158,16
+TotalCharges,Acak,Median-of-three,1000,Rekursif,0.8555,9158,16
+TotalCharges,Acak,Awal,2500,Iteratif,2.7541,32588,27
+TotalCharges,Acak,Awal,2500,Rekursif,2.6439,32588,27
+TotalCharges,Acak,Tengah,2500,Iteratif,2.8415,32914,31
+TotalCharges,Acak,Tengah,2500,Rekursif,2.7362,32914,31
+TotalCharges,Acak,Acak,2500,Iteratif,3.2738,32380,25
+TotalCharges,Acak,Acak,2500,Rekursif,3.147,32380,25
+TotalCharges,Acak,Median-of-three,2500,Iteratif,2.5557,27255,20
+TotalCharges,Acak,Median-of-three,2500,Rekursif,2.5397,27255,20
+TotalCharges,Acak,Awal,5000,Iteratif,6.0491,69741,30
+TotalCharges,Acak,Awal,5000,Rekursif,5.8752,69741,30
+TotalCharges,Acak,Tengah,5000,Iteratif,6.0096,71596,29
+TotalCharges,Acak,Tengah,5000,Rekursif,5.9206,71596,29
+TotalCharges,Acak,Acak,5000,Iteratif,7.0737,72129,31
+TotalCharges,Acak,Acak,5000,Rekursif,6.8606,72129,31
+TotalCharges,Acak,Median-of-three,5000,Iteratif,5.444,58977,23
+TotalCharges,Acak,Median-of-three,5000,Rekursif,5.4804,58977,23
+TotalCharges,Hampir terurut,Awal,100,Iteratif,0.1316,3363,91
+TotalCharges,Hampir terurut,Awal,100,Rekursif,0.1297,3363,91
+TotalCharges,Hampir terurut,Tengah,100,Iteratif,0.0444,482,7
+TotalCharges,Hampir terurut,Tengah,100,Rekursif,0.0421,482,7
+TotalCharges,Hampir terurut,Acak,100,Iteratif,0.0737,710,15
+TotalCharges,Hampir terurut,Acak,100,Rekursif,0.0708,710,15
+TotalCharges,Hampir terurut,Median-of-three,100,Iteratif,0.0508,591,25
+TotalCharges,Hampir terurut,Median-of-three,100,Rekursif,0.0484,591,25
+TotalCharges,Hampir terurut,Awal,500,Iteratif,2.5754,60543,317
+TotalCharges,Hampir terurut,Awal,500,Rekursif,2.4277,60543,317
+TotalCharges,Hampir terurut,Tengah,500,Iteratif,0.3075,3605,13
+TotalCharges,Hampir terurut,Tengah,500,Rekursif,0.2949,3605,13
+TotalCharges,Hampir terurut,Acak,500,Iteratif,0.4721,4779,21
+TotalCharges,Hampir terurut,Acak,500,Rekursif,0.4566,4779,21
+TotalCharges,Hampir terurut,Median-of-three,500,Iteratif,0.4085,6705,83
+TotalCharges,Hampir terurut,Median-of-three,500,Rekursif,0.397,6705,83
+TotalCharges,Hampir terurut,Awal,1000,Iteratif,7.017,160920,406
+TotalCharges,Hampir terurut,Awal,1000,Rekursif,6.7964,160920,406
+TotalCharges,Hampir terurut,Tengah,1000,Iteratif,0.7459,8471,18
+TotalCharges,Hampir terurut,Tengah,1000,Rekursif,0.7213,8471,18
+TotalCharges,Hampir terurut,Acak,1000,Iteratif,1.0419,10460,22
+TotalCharges,Hampir terurut,Acak,1000,Rekursif,1.0047,10460,22
+TotalCharges,Hampir terurut,Median-of-three,1000,Iteratif,1.0861,18585,82
+TotalCharges,Hampir terurut,Median-of-three,1000,Rekursif,1.0454,18585,82
+TotalCharges,Hampir terurut,Awal,2500,Iteratif,21.6787,513373,647
+TotalCharges,Hampir terurut,Awal,2500,Rekursif,21.3859,513373,647
+TotalCharges,Hampir terurut,Tengah,2500,Iteratif,2.2492,26442,22
+TotalCharges,Hampir terurut,Tengah,2500,Rekursif,2.1789,26442,22
+TotalCharges,Hampir terurut,Acak,2500,Iteratif,2.9626,32311,26
+TotalCharges,Hampir terurut,Acak,2500,Rekursif,2.9192,32311,26
+TotalCharges,Hampir terurut,Median-of-three,2500,Iteratif,5.1041,99683,153
+TotalCharges,Hampir terurut,Median-of-three,2500,Rekursif,5.0794,99683,153
+TotalCharges,Hampir terurut,Awal,5000,Iteratif,47.7314,1136961,485
+TotalCharges,Hampir terurut,Awal,5000,Rekursif,47.448,1136961,485
+TotalCharges,Hampir terurut,Tengah,5000,Iteratif,4.9762,59806,26
+TotalCharges,Hampir terurut,Tengah,5000,Rekursif,4.8217,59806,26
+TotalCharges,Hampir terurut,Acak,5000,Iteratif,6.5341,72078,30
+TotalCharges,Hampir terurut,Acak,5000,Rekursif,6.3375,72078,30
+TotalCharges,Hampir terurut,Median-of-three,5000,Iteratif,11.4824,225319,181
+TotalCharges,Hampir terurut,Median-of-three,5000,Rekursif,11.5295,225319,181
+TotalCharges,Terurut,Awal,100,Iteratif,0.1884,4950,99
+TotalCharges,Terurut,Awal,100,Rekursif,0.1934,4950,99
+TotalCharges,Terurut,Tengah,100,Iteratif,0.0441,480,6
+TotalCharges,Terurut,Tengah,100,Rekursif,0.0419,480,6
+TotalCharges,Terurut,Acak,100,Iteratif,0.0728,724,15
+TotalCharges,Terurut,Acak,100,Rekursif,0.0706,724,15
+TotalCharges,Terurut,Median-of-three,100,Iteratif,0.0482,480,6
+TotalCharges,Terurut,Median-of-three,100,Rekursif,0.0466,480,6
+TotalCharges,Terurut,Awal,500,Iteratif,5.1869,124750,499
+TotalCharges,Terurut,Awal,500,Rekursif,4.8456,124750,499
+TotalCharges,Terurut,Tengah,500,Iteratif,0.2793,3503,9
+TotalCharges,Terurut,Tengah,500,Rekursif,0.2699,3503,9
+TotalCharges,Terurut,Acak,500,Iteratif,0.4608,4630,18
+TotalCharges,Terurut,Acak,500,Rekursif,0.4462,4630,18
+TotalCharges,Terurut,Median-of-three,500,Iteratif,0.3215,4154,64
+TotalCharges,Terurut,Median-of-three,500,Rekursif,0.3123,4154,64
+TotalCharges,Terurut,Awal,1000,Iteratif,20.7441,499500,999
+TotalCharges,Terurut,Awal,1000,Rekursif,19.9643,499500,999
+TotalCharges,Terurut,Tengah,1000,Iteratif,0.6481,7996,10
+TotalCharges,Terurut,Tengah,1000,Rekursif,0.6291,7996,10
+TotalCharges,Terurut,Acak,1000,Iteratif,1.0236,10468,22
+TotalCharges,Terurut,Acak,1000,Rekursif,1.0012,10468,22
+TotalCharges,Terurut,Median-of-three,1000,Iteratif,0.6849,8057,20
+TotalCharges,Terurut,Median-of-three,1000,Rekursif,0.6626,8057,20
+TotalCharges,Terurut,Awal,2500,Iteratif,126.4292,3123750,2499
+TotalCharges,Terurut,Awal,2500,Rekursif,122.9501,3123750,2499
+TotalCharges,Terurut,Tengah,2500,Iteratif,1.903,23459,15
+TotalCharges,Terurut,Tengah,2500,Rekursif,1.8617,23459,15
+TotalCharges,Terurut,Acak,2500,Iteratif,2.9507,32824,29
+TotalCharges,Terurut,Acak,2500,Rekursif,2.8878,32824,29
+TotalCharges,Terurut,Median-of-three,2500,Iteratif,2.235,28394,160
+TotalCharges,Terurut,Median-of-three,2500,Rekursif,2.1546,28394,160
+TotalCharges,Terurut,Awal,5000,Iteratif,489.9391,12497500,4999
+TotalCharges,Terurut,Awal,5000,Rekursif,485.5482,12497500,4999
+TotalCharges,Terurut,Tengah,5000,Iteratif,4.174,51956,17
+TotalCharges,Terurut,Tengah,5000,Rekursif,4.0476,51956,17
+TotalCharges,Terurut,Acak,5000,Iteratif,6.3963,71048,33
+TotalCharges,Terurut,Acak,5000,Rekursif,6.2567,71048,33
+TotalCharges,Terurut,Median-of-three,5000,Iteratif,4.5644,55402,83
+TotalCharges,Terurut,Median-of-three,5000,Rekursif,4.426,55402,83
